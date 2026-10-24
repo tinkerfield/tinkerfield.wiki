@@ -1,1 +1,0 @@
-[5-currency-hedging-oops-for-first-time-multi-currency-teams_TinkerfieldOU.pdf](https://github.com/user-attachments/files/33906447/5-currency-hedging-oops-for-first-time-multi-currency-teams_TinkerfieldOU.pdf)
